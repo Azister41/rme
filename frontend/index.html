@@ -176,7 +176,7 @@ function check(p,no){
   return{ok:true,msg:p==="kes"?"Aktif, hak kelas "+(Number(no.slice(-1))%3+1)+".":"Aktif, program JKK terdaftar."};
 }
 function nav(v,id){view=v;sel=id==null?null:id;chk=null;render()}
-var API="";/* isi "/api" bila dijalankan lewat server.js */
+var API="http://localhost:3001";/* isi "/api" bila dijalankan lewat server.js */
 if(API)S={v:[],n:0,log:[]};
 var tok="";try{tok=sessionStorage.getItem("tok")||""}catch(e){}
 function H(){return {"Content-Type":"application/json",Authorization:"Bearer "+tok}}
