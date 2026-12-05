@@ -4,7 +4,7 @@ Aplikasi Rekam Medis Elektronik (RME) Klinik terintegrasi BPJS.
 1 file HTML, tanpa build, tanpa install. Data demo tersimpan di `localStorage` browser.
 
 ## Demo
-Buka: https://azister41.github.io/rme-klinik-careplus/
+Buka: https://azister41.github.io/rme/
 
 Login demo:
 - Admin: `admin` / `admin123`
